@@ -1,91 +1,76 @@
+% Casilla para marcar (sin depender de amssymb)
+\providecommand{\casilla}{\fbox{\rule{0pt}{0.55em}\rule{0.55em}{0pt}}}
 \chapter{El Motor de Juego ZINA}
 
 El \textbf{Sistema ZINA} es un reglamento narrativo ligero adaptado de los principios de diseño de \emph{Powered by the Apocalypse} (PbtA) y \emph{The Veil}. En este sistema no existen tiradas pasivas de percepción ni estadísticas físicas convencionales. Lo que impulsa la historia y determina el desenlace de los riesgos es la \textbf{emoción} con la que el personaje actúa en la ficción.
 
+Este capítulo es la \textbf{fuente única de las reglas}. Los módulos de aventura (\emph{La Lotería Azul 2084} y \emph{Etxearen Zina 2102}) no repiten el reglamento: solo indican sus ajustes de campaña. Si un módulo y este manual discrepan en algo que el módulo no declara expresamente como ajuste, manda este manual.
+
 \section{Filosofía de juego: La conversación}
 
-Una partida de NeoBilbao fluye como una conversación entre los jugadores y el Director de Juego:
+Una partida de NeoBilbao fluye como una conversación entre los jugadores y el Director de Juego (DJ):
 \begin{enumerate}
   \item El Director describe la situación opresiva, el entorno y los peligros inmediatos.
-  \item Los jugadores responden describiendo qué hacen, dicen o intentan sus personajes.
+  \item Los jugadores responden describiendo qué hacen, dicen o intentan sus personajes, \textbf{en primera persona siempre que puedan}.
   \item Solo cuando la acción del personaje encaja con el disparador de un \textbf{Movimiento} y conlleva un riesgo real, se toman los dados. La ficción dicta la regla, y el resultado de los dados transforma la ficción.
 \end{enumerate}
 
+\begin{CajaRegla}{La regla de oro: di la emoción e interprétala}
+Antes de tirar, \textbf{nombra en voz alta la emoción} con la que actúa tu personaje y muéstrala: el puño que tiembla, la voz que se quiebra, la sonrisa torcida. La emoción no es un número que eliges por conveniencia; es cómo se te nota. Si tu descripción no transmite esa emoción, el Director puede pedirte otra.
+\end{CajaRegla}
+
 \section{Las emociones del Sistema ZINA}
 
-En lugar de Fuerza o Inteligencia, los personajes poseen valores emocionales que reflejan su estado psicológico y su forma de relacionarse con el mundo:
+En lugar de Fuerza o Inteligencia, los personajes poseen valores emocionales (de $-1$ a $+2$ al empezar) que reflejan su estado psicológico y su forma de relacionarse con el mundo:
 
 \begin{itemize}
   \item \lead{Enfadado:} Furia de clase, frustración acumulada, indignación moral y violencia visceral. Se utiliza cuando el personaje ataca de frente, rompe una puerta a patadas o confronta a un capataz.
   \item \lead{Asustado:} Instinto de supervivencia, adrenalina pura, terror y prudencia. Se emplea cuando el personaje huye a la desesperada, se oculta en las sombras o esquiva un peligro letal.
   \item \lead{Culpable:} El peso de los errores pasados, la vergüenza y el auto-reproche. Es la emoción que impulsa a violar códigos de seguridad, hackear terminales corporativas o asumir riesgos suicidas para enmendar una falta.
-  \item \lead{Afligido:} Empatía, dolor por la pérdida de seres queridos, tristeza compartida y compasión. Se utiliza para consolar a un herido, tratar traumas médicos o apelar a los sentimientos de otra persona.
+  \item \lead{Afligido:} Empatía, dolor por la pérdida de seres queridos, tristeza compartida y compasión. Se utiliza para consolar a un herido, curar, o apelar a los sentimientos de otra persona.
   \item \lead{Pacífico:} Calma forzada, desapego analítico, sangre fría y meticulosidad. Se utiliza cuando el personaje opera maquinaria con pulso firme, falsifica un albarán burocrático o analiza un plano técnico sin alterarse.
   \item \lead{Alegre:} Esperanza activa, humor rebelde, calidez humana y orgullo de barrio.
     \begin{itemize}
       \item \textbf{Activo en 2084:} Representa la fuerza moral de la clase trabajadora de La Margen antes del encierro total.
-      \item \textbf{Extinguido en 2102:} En los Zócalos Industriales de 2102, esta emoción está tachada con una \textbf{X} en la hoja de personaje; la alegría se ha perdido tras la Guerra del Plasma y el pacto forzado del Velo.
+      \item \textbf{Extinguido en 2102:} En los Zócalos Industriales de 2102, esta emoción está tachada con una \textbf{X} en la hoja de personaje; la alegría se ha perdido tras la Guerra del Plasma y el encierro bajo el Velo. No recibe valor y no puede usarse para tirar.
     \end{itemize}
 \end{itemize}
 
 \section{La mecánica de resolución (2d6 + Emoción)}
 
-Cuando un movimiento requiere tirar dados, el jugador lanza \textbf{dos dados de seis caras (2d6)} y suma el modificador de la emoción que mejor describe su actitud:
+Cuando un movimiento requiere tirar dados, el jugador lanza \textbf{dos dados de seis caras (2d6)} y suma el modificador de la emoción del movimiento:
 
 \begin{CajaRegla}{La escala de tres resultados de ZINA}
 \begin{itemize}
-  \item \textbf{10 o más (Éxito Total):} Logras exactamente lo que pretendías. Tomas la iniciativa en la escena y no sufres consecuencias negativas imprevistas.
-  \item \textbf{7 a 9 (Éxito con Coste):} Consigues tu objetivo básico, pero el Director introduce una complicación, un dilema o un precio: sufres daño, aumentas tu nivel de Zama, pierdes un objeto valioso o alertas a patrullas cercanas.
-  \item \textbf{6 o menos (Fallo):} Las cosas se tuercen drásticamente. El Director toma el control y realiza un \textbf{Movimiento Duro}: una emboscada, una sobrecarga en el reactor, la rotura de un equipo vital o un aumento crítico de la tensión.
+  \item \textbf{10 o más (Éxito Total):} Logras exactamente lo que pretendías y la escena se inclina a tu favor: eres tú quien marca el siguiente paso.
+  \item \textbf{7 a 9 (Éxito con Coste):} Consigues tu objetivo básico, pero el Director introduce una complicación, un dilema o un precio: marcas una Herida o 1 de Zama, pierdes un objeto valioso, se activa una etiqueta del entorno o alertas a patrullas cercanas.
+  \item \textbf{6 o menos (Fallo):} Las cosas se tuercen. El Director realiza un \textbf{Movimiento Duro} (véase \emph{Dirigir ZINA}): una emboscada, una sobrecarga en el reactor, la rotura de un equipo vital, una Herida o Zama. Fallar \textbf{no} da Zama automáticamente: solo cuando el Movimiento Duro lo justifica en la ficción.
 \end{itemize}
 \end{CajaRegla}
 
-\section{Zama (Carga y Colapso)}
-
-La \textbf{Zama} representa el agotamiento mental, la acumulación de neurotoxinas y el desgaste psicológico que soporta el personaje.
-\begin{itemize}
-  \item La escala va de \textbf{0 a 6 puntos}.
-  \item Todo personaje comienza con \textbf{0 de Zama}.
-  \item El estrés aumenta al inhalar gases ácidos, al fallar tiradas traumáticas o al sufrir ataques neurotóxicos de los Auditores o la División Sorgin.
-  \item \lead{Alcanzar 6 de Zama (El Colapso):} El personaje no muere necesariamente, pero queda incapacitado. Puede sufrir un ataque de pánico ciego, caer en coma catatónico, desmayarse por sobrecarga o acatar sumisamente las órdenes corporativas por terror psicológico.
-  \item \lead{Aliviar la Zama:} Se reduce compartiendo descansos en refugios seguros, consumiendo fármacos de urgencia o desahogándose fraternalmente en una tasca.
-\end{itemize}
-
-\section{La Reserva de Auzolan (Solidaridad)}
-
-El \textbf{Auzolan} es el fondo compartido de apoyo obrero y vecinal:
-\begin{itemize}
-  \item Al inicio de cada sesión de juego, el grupo recibe \textbf{1 punto de Auzolan por cada jugador en la mesa}.
-  \item Cualquier jugador puede gastar puntos de la reserva en cualquier momento para:
-    \begin{enumerate}
-      \item \textbf{Echar un cable (+1):} Otorgar un bono de +1 a la tirada de un compañero cercano tras describir cómo le ayuda físicamente o le grita una advertencia.
-      \item \textbf{Declarar un recurso de barrio:} Declarar que en la escena existe un contacto conocido, una trampilla de escape o una caja de herramientas olvidada.
-      \item \textbf{Absorber el golpe:} Reducir en 1 punto el daño o la Zama que fuera a recibir un aliado adyacente.
-      \item \textbf{Pausa comunal:} Durante un descanso seguro en una tasca o barracón, gastar 1 punto de Auzolan reduce en 1 punto la Zama de todos los personajes presentes.
-    \end{enumerate}
-\end{itemize}
+No hay iniciativa ni turnos. El Director reparte el \textbf{foco}: pregunta «¿qué haces?» a quien la ficción señale, y procura que nadie se quede más de un par de intercambios sin protagonismo. Cuando una regla habla de «un intercambio», se refiere a una acción arriesgada de cada personaje implicado.
 
 \section{Movimientos Básicos Comunes}
 
-Todos los personajes, independientemente de su arquetipo, tienen acceso a los siguientes movimientos fundamentales:
+Todos los personajes, independientemente de su arquetipo, tienen acceso a seis movimientos fundamentales, uno por emoción, y a un séptimo comodín.
 
-\subsection{1. Atacar / Forcejear (+Enfadado)}
+\subsection{Atacar / Forcejear (+Enfadado)}
 Cuando recurres a la fuerza bruta, embistes a un guardia o golpeas con una herramienta pesada:
 \begin{itemize}
-  \item \textbf{10+:} Derribas o inutilizas a tu adversario sin sufrir daño a cambio.
-  \item \textbf{7--9:} Logras herir o apartar a tu oponente, pero él te alcanza en el forcejeo: sufres daño físico o aumentas tu Zama en 1 punto.
+  \item \textbf{10+:} Derribas, desarmas o inutilizas a tu adversario sin sufrir daño a cambio.
+  \item \textbf{7--9:} Logras herir o apartar a tu oponente, pero él te alcanza en el forcejeo: el Director elige si marcas una Herida o 1 de Zama.
   \item \textbf{Fallo:} Tu ataque falla estrepitosamente o tu arma se atasca; quedas a merced del contraataque.
 \end{itemize}
 
-\subsection{2. Infiltrarse / Ocultarse (+Asustado)}
-Cuando te mueves entre las sombras, esquivas el haz de un dron Tártalo o te escondes tras un contenedor:
+\subsection{Infiltrarse / Ocultarse (+Asustado)}
+Cuando te mueves entre las sombras, huyes a la carrera, esquivas el haz de un dron Tártalo o te escondes tras un contenedor:
 \begin{itemize}
   \item \textbf{10+:} Pasas totalmente desapercibido y alcanzas tu posición de cobertura.
   \item \textbf{7--9:} Llegas a tu destino, pero dejas una pista visible, haces ruido o te ves obligado a abandonar un objeto de tu equipo para no ser visto.
   \item \textbf{Fallo:} Quedas acorralado en un callejón sin salida bajo el foco de seguridad.
 \end{itemize}
 
-\subsection{3. Hackear / Puentear Sistemas (+Culpable)}
+\subsection{Hackear / Puentear Sistemas (+Culpable)}
 Cuando conectas cables a una terminal, descifras un código de esclusa o sobrecargas un panel eléctrico:
 \begin{itemize}
   \item \textbf{10+:} Obtienes acceso total, extraes los datos o activas el mecanismo limpiamente.
@@ -93,26 +78,147 @@ Cuando conectas cables a una terminal, descifras un código de esclusa o sobreca
   \item \textbf{Fallo:} La terminal se bloquea, emite una descarga eléctrica (1 de Zama) y transmite tu ubicación al puesto de control.
 \end{itemize}
 
-\subsection{4. Manipular / Conectar (+Afligido)}
-Cuando apelas al dolor compartido, consuelas a una víctima o intentas conmover a un trabajador para que colabore:
+\subsection{Manipular / Conectar (+Afligido)}
+Cuando apelas al dolor compartido, consuelas a una víctima, intentas conmover a alguien para que colabore o \textbf{curas} a un compañero:
 \begin{itemize}
-  \item \textbf{10+:} La persona empatiza contigo, se abre y te concede la ayuda o información solicitada.
-  \item \textbf{7--9:} Colabora, pero exige una garantía a cambio: comida, medicinas o que asumas un riesgo por ella.
-  \item \textbf{Fallo:} La persona se cierra en banda, dominada por el miedo a las represalias corporativas, o te delata a la guardia.
+  \item \textbf{10+:} La persona empatiza contigo, se abre y te concede la ayuda o información solicitada. Si curas, borras una Herida Grave (pasa a Leve) o 2 de Zama.
+  \item \textbf{7--9:} Colabora, pero exige una garantía a cambio: comida, medicinas o que asumas un riesgo por ella. Si curas, borras una Herida Leve o 1 de Zama, y gastas suministros.
+  \item \textbf{Fallo:} La persona se cierra en banda, dominada por el miedo a las represalias corporativas, o te delata. Si curas, el paciente empeora o perdéis un tiempo que no teníais.
 \end{itemize}
 
-\subsection{5. Analizar con Sangre Fría (+Pacífico)}
-Cuando estudias un plano arquitectónico, examinas una herida bajo presión o intentas mantener la compostura ante un interrogatorio:
+\subsection{Analizar con Sangre Fría (+Pacífico)}
+Cuando estudias un plano arquitectónico, examinas una escena o un cadáver, o intentas mantener la compostura ante un interrogatorio:
 \begin{itemize}
-  \item \textbf{10+:} El Director te revela con claridad la mayor debilidad de la escena o la mejor ruta de escape. Tienes +1 a tu siguiente acción al actuar según esa información.
-  \item \textbf{7--9:} Descubres un detalle crucial, pero pierdes segundos valiosos o te expones a ser sorprendido.
+  \item \textbf{10+:} Haz dos preguntas al Director (por ejemplo: «¿Cuál es la mayor debilidad aquí?», «¿Cuál es la mejor ruta de escape?», «¿Quién miente?»). Tienes $+1$ a tu siguiente acción si actúas según las respuestas.
+  \item \textbf{7--9:} Haz una pregunta, pero pierdes segundos valiosos o te expones a ser sorprendido.
   \item \textbf{Fallo:} Tu análisis es erróneo o te bloqueas mentalmente por la tensión.
 \end{itemize}
 
-\subsection{6. Infundir Esperanza (+Alegre -- Solo Era 2084)}
+\subsection{Infundir Esperanza (+Alegre -- Solo Era 2084)}
 Cuando cuentas un chiste en mitad del peligro, recuerdas a tus compañeros que saldréis de esta o cantas un himno obrero en la tasca:
 \begin{itemize}
-  \item \textbf{10+:} Tus compañeros recuperan la calma: tú y un aliado adyacente reducís 1 punto de Zama inmediatamente.
-  \item \textbf{7--9:} Levantas la moral del grupo, pero tu optimismo llama la atención de quien no debe o te hace bajar la guardia.
-  \item \textbf{Fallo:} La realidad aplastante apaga tus palabras; el grupo sufre 1 punto de Zama por desesperación.
+  \item \textbf{10+:} Tus compañeros recuperan la calma: tú y un aliado presente borráis 1 de Zama inmediatamente.
+  \item \textbf{7--9:} Levantas la moral, pero tu optimismo llama la atención de quien no debe o te hace bajar la guardia. Un aliado borra 1 de Zama.
+  \item \textbf{Fallo:} La realidad aplastante apaga tus palabras; todos los presentes marcan 1 de Zama por desesperación.
+\end{itemize}
+
+\subsection{Actuar a Pecho Descubierto (+la emoción que interpretes)}
+Cuando haces algo arriesgado que no encaja en ningún otro movimiento (saltar entre dos pasarelas, aguantar la respiración en un conducto de gas, sostener la mirada a un Auditor), di qué emoción te empuja, interprétala y tira con ella:
+\begin{itemize}
+  \item \textbf{10+:} Lo consigues.
+  \item \textbf{7--9:} Lo consigues, pero el Director te ofrece un precio o una elección difícil.
+  \item \textbf{Fallo:} Movimiento Duro.
+\end{itemize}
+
+\section{Heridas y Armadura (el cuerpo)}
+
+NeoBilbao no lleva la cuenta de los puntos de vida. El cuerpo se mide con un único \textbf{carril de Heridas} de seis casillas:
+
+\begin{center}
+\textbf{Leve} \casilla\,\casilla\,\casilla \quad \textbf{Grave} \casilla\,\casilla \quad \textbf{Crítica} \casilla
+\end{center}
+
+\begin{itemize}
+  \item \lead{Marcar Heridas:} Cuando la ficción te hace daño físico (un golpe, una quemadura, un disparo, un derrumbe), marcas la siguiente casilla libre. Si la amenaza tiene la etiqueta \etiqueta{Brutal}, marcas \textbf{dos}. No hay números de daño: la ficción y las etiquetas lo dicen todo.
+  \item \lead{Leve:} Magulladuras, cortes de chapa, quemaduras superficiales. Sin efecto mecánico: interprétalo.
+  \item \lead{Grave:} Fracturas, quemaduras de plasma, descargas neurales. Mientras tengas alguna casilla Grave marcada, tienes $-1$ a todas las tiradas físicas.
+  \item \lead{Crítica:} Hemorragia severa o fallo multiorgánico. Quedas fuera de juego. Si nadie te estabiliza (\emph{Manipular / Conectar} para curar, o un movimiento de sanador) antes de que termine la escena, mueres o desapareces de la historia, a tu elección y la del Director.
+  \item \lead{Curarse:} Las Heridas Leves se borran al terminar una escena de descanso o Desahogo. Las Graves y la Crítica solo bajan con cuidados (\emph{Manipular / Conectar} o movimientos de arquetipo). Al estabilizar una Crítica, pasa a Grave.
+  \item \lead{Armadura (0--1):} Un chaleco de kevlar, un traje de presión o un exoesqueleto dan \textbf{Armadura 1}. Una vez por escena, puedes ignorar una Herida describiendo cómo la protección se abolla, se raja o se rompe. Las amenazas \etiqueta{Penetrante} ignoran la Armadura.
+\end{itemize}
+
+\section{Zama: la carga y el Colapso (la mente)}
+
+La \textbf{Zama} representa el agotamiento mental, la acumulación de neurotoxinas y el desgaste psicológico que soporta el personaje.
+\begin{itemize}
+  \item La escala va de \textbf{0 a 6}. Todo personaje comienza con \textbf{0 de Zama}.
+  \item \lead{Cómo se gana:} 1 de Zama por un éxito con coste o un Movimiento Duro que lo justifique, por inhalar gases, por una descarga del Velo o una terminal, por ataques \etiqueta{Neurotóxico}. \textbf{2 de Zama} por presenciar un horror que rompe al personaje (lo marca el módulo o el Director, nunca más de una vez por escena).
+  \item \lead{Al límite (3 o más):} Tu \textbf{Grieta} aflora (véase \emph{Creación de Personajes}): un tic, una manía o un gesto que la mesa debe ver. Cuando la interpretas en un momento inoportuno, el Director puede darte $+1$ a una tirada o convertirla en una complicación.
+  \item \lead{Alcanzar 6 (El Colapso):} El personaje se rompe durante el resto de la escena. Elige cómo: pánico ciego, catatonia, rabia sin control, obediencia sumisa a la voz corporativa. Interprétalo; el Director te dirá qué cuesta. Al terminar la escena, tu Zama baja a 3 y escribes una \textbf{Secuela}: una frase que describe qué se te ha quedado roto («No soporto las sirenas», «Ya no recuerdo la voz de mi hija»). Con la tercera Secuela, el personaje se retira de la historia: nadie vuelve de ahí.
+\end{itemize}
+
+\subsection*{El Desahogo}
+En un lugar seguro (la trastienda de una tasca, un conducto abandonado, un barracón con la radio baja), un personaje puede jugar una breve escena con otro personaje: una confesión, un recuerdo, una canción, una bronca que necesitaba salir. Ambos borran \textbf{1 de Zama}; si la escena revela algo nuevo de quien se desahoga, este borra \textbf{2}. Cada personaje puede desahogarse una vez por sesión. Compartir algo \etiqueta{Reconfortante} (kalimotxo, un cigarrillo auténtico) borra 1 de Zama adicional.
+
+\section{La Reserva de Auzolan (Solidaridad)}
+
+El \textbf{Auzolan} es el fondo compartido de apoyo obrero y vecinal:
+\begin{itemize}
+  \item Al inicio de cada sesión, la reserva se llena con \textbf{1 punto por cada jugador en la mesa}. Ese es también su máximo: nunca puede tener más puntos que jugadores. Los puntos no gastados se pierden al acabar la sesión.
+  \item Cualquier jugador puede gastar 1 punto de la reserva en cualquier momento para:
+    \begin{enumerate}
+      \item \textbf{Echar un cable (+1):} Otorgar $+1$ a la tirada de un compañero, antes o después de tirar, tras describir cómo le ayudas o qué le gritas.
+      \item \textbf{Declarar un recurso de barrio:} Declarar que en la escena existe un contacto conocido, una trampilla de escape o una caja de herramientas olvidada.
+      \item \textbf{Cubrir a un compañero:} Anular una Herida o 1 de Zama que fuera a recibir un aliado presente, describiendo cómo te interpones.
+    \end{enumerate}
+  \item Un mismo punto produce un único efecto.
+\end{itemize}
+
+\section{Etiquetas}
+
+Las \textbf{etiquetas} son palabras clave breves que describen el equipo, el entorno o el estado de los personajes. No son modificadores: le dicen a la mesa qué es posible y qué puede salir mal. Solo existen las de estas tres listas; si necesitas otra, descríbela en la ficción.
+
+\subsection*{Equipo y armas}
+\begin{itemize}
+  \item \etiqueta{Brutal}: Si hiere, marca dos Heridas en lugar de una.
+  \item \etiqueta{Penetrante}: Ignora la Armadura.
+  \item \etiqueta{Contundente}: Rompe chapa, cerraduras y blindajes ligeros; siempre hace ruido.
+  \item \etiqueta{Corto}: Solo sirve a quemarropa o cuerpo a cuerpo.
+  \item \etiqueta{A distancia}: Alcanza objetivos lejanos; inútil en un forcejeo.
+  \item \etiqueta{Pesado}: Requiere dos manos o esfuerzo; impide ocultarse con soltura.
+  \item \etiqueta{Ruidoso}: Alerta a patrullas, Tártalos y vecinos.
+  \item \etiqueta{Discreto}: Fácil de ocultar en un cacheo o ante un escáner.
+  \item \etiqueta{Consumible}: Se agota tras un éxito con coste o un fallo.
+  \item \etiqueta{Improvisado}: Hecho de chatarra; se rompe con un fallo.
+  \item \etiqueta{No letal}: En lugar de Heridas, deja al objetivo \etiqueta{Aturdido}.
+  \item \etiqueta{Neurotóxico}: Hiere la mente: marca Zama en lugar de Heridas.
+  \item \etiqueta{Protector}: Otorga Armadura 1.
+  \item \etiqueta{Médico}: Necesario para curar Heridas Graves sin pagar un precio extra.
+  \item \etiqueta{Reconfortante}: Compartido en un Desahogo, borra 1 de Zama adicional.
+\end{itemize}
+
+\subsection*{Entorno}
+El Director puede activar estas etiquetas del escenario en los éxitos con coste y en los Movimientos Duros:
+\begin{itemize}
+  \item \etiqueta{Ácido}: Corroe ropa, sellos y metal; quien se detiene, marca una Herida o pierde equipo.
+  \item \etiqueta{Oscuro}: Niebla o apagón; facilita ocultarse y también las emboscadas.
+  \item \etiqueta{Estruendo}: El ruido de la maquinaria tapa pasos y gritos, y corta las radios.
+  \item \etiqueta{Alta temperatura}: El calor agota: cada escena aquí cuesta 1 de Zama.
+  \item \etiqueta{Vigilado}: Cámaras, Auditores o sensores del Velo activos.
+  \item \etiqueta{Inestable}: Pasarelas o estructuras a punto de ceder.
+  \item \etiqueta{Electrificado}: Cables pelados o fugas de plasma; tocar sin protección es una Herida \etiqueta{Brutal}.
+\end{itemize}
+
+\subsection*{Condiciones}
+Las condiciones son estados temporales. Cada una impone $-1$ a las tiradas que afecta (o la restricción indicada) y se borra cuando la ficción la resuelve o tras una escena tranquila:
+\begin{itemize}
+  \item \etiqueta{Aturdido}: $-1$ a pensar con calma (Pacífico, Culpable).
+  \item \etiqueta{Atemorizado}: $-1$ a enfrentarte directamente (Enfadado, Manipular).
+  \item \etiqueta{Intoxicado}: $-1$ a las tiradas físicas.
+  \item \etiqueta{Tembloroso}: $-1$ a cualquier tarea de precisión.
+  \item \etiqueta{Desarmado}: Has perdido tu herramienta o arma principal.
+  \item \etiqueta{Aislado}: Separado del grupo; no puedes recibir Auzolan.
+\end{itemize}
+
+\section{Ventaja}
+Algunas reglas te dan \textbf{ventaja}: tira \textbf{3d6} y quédate con los dos mejores. La ventaja no se acumula: o la tienes o no.
+
+\section{Vínculo, Lazo y Avance}
+
+Cada personaje tiene dos ataduras. Son la parte más importante de la ficha: sin ellas no hay teatro.
+
+\begin{itemize}
+  \item \lead{Vínculo (con la cuadrilla):} Una relación con otro personaje jugador. Una vez por sesión, cuando arriesgas algo por esa persona, tienes $+1$ a la tirada.
+  \item \lead{Lazo (con alguien que no está):} La persona por la que luchas y un recuerdo concreto de ella. En 2102 es tu hijo o tu hija, y el recuerdo de por qué firmaste el Etxearen Zina. En 2084 es alguien a quien proteges o has perdido (un familiar, una vecina, el ganador de la Lotería). Anota su nombre, el recuerdo y la promesa que le hiciste.
+    \begin{itemize}
+      \item \textbf{Invocar el Lazo:} Una vez por sesión, antes de tirar, cuenta en voz alta el recuerdo (una frase, en presente: «Tiene seis años y me pide que no llore») y tira con \textbf{ventaja}.
+      \item \textbf{Traicionar el Lazo:} Cuando actúas contra ese recuerdo o esa promesa (lo niegas, lo usas como moneda, eliges salvarte antes que a esa persona), marcas \textbf{2 de Zama}. El Director puede preguntarte si de verdad quieres hacerlo; la decisión es tuya.
+    \end{itemize}
+  \item \lead{Avance:} Al final de cada sesión, responde en voz alta. Por cada «sí», marca una casilla de avance:
+    \begin{enumerate}
+      \item ¿Has arriesgado algo importante por tu Lazo?
+      \item ¿Has interpretado tu Grieta o una Secuela cuando más dolía?
+      \item ¿Has revelado algo nuevo de tu personaje en un Desahogo?
+    \end{enumerate}
+    Al llegar a \textbf{5 casillas}, bórralas y elige una mejora: $+1$ a una emoción (máximo $+3$), un movimiento más de tu arquetipo, o borrar una Secuela.
 \end{itemize}
