@@ -5,7 +5,7 @@ License: Creative Commons Attribution-NonCommercial 4.0 International (CC BY-NC 
 
 > **Manual de reglas y guía de ambientación para el juego de rol de mesa de NeoBilbao**  
 > **Sistema ZINA** (motor narrativo emocional inspirado en *Powered by the Apocalypse* y *The Veil*)  
-> **Autor:** Samtzai | **Formato:** A5 Editorial (70 páginas) + 2 Fichas A4  
+> **Autor:** Samtzai | **Formato:** A5 Editorial (74 páginas) + 2 Fichas A4  
 > 🛡️ **Libro de jugadores, sin spoilers:** Este manual es la **fuente única de reglas, glosario y arquetipos** de NeoBilbao. Cuenta la *versión oficial* de la historia de la colonia (lo que creen los personajes) y contiene todas las reglas, la ambientación histórica, la geografía urbana, las facciones, la tecnología y los diez arquetipos oficiales sin desvelar las tramas ni los secretos de las aventuras *La Lotería Azul* (2084) o *Etxearen Zina* (2102). Los módulos de aventura solo añaden sus ajustes de campaña y los secretos del Director.
 
 ---
@@ -14,7 +14,17 @@ License: Creative Commons Attribution-NonCommercial 4.0 International (CC BY-NC 
 
 | 📖 Manual Completo (PDF) | 📋 Ficha de Personaje 2084 (PDF) | 📋 Ficha de Personaje 2102 (PDF) |
 | :---: | :---: | :---: |
-| [**Abrir Manual (70 págs, A5)**](main.pdf) | [**Ficha 2084: La Margen (A4)**](ficha_personaje_2084.pdf) | [**Ficha 2102: Los Zócalos (A4)**](ficha_personaje_2102.pdf) |
+| [**Descargar manual (74 págs, A5)**](https://github.com/samtzai/neobilbao-ruleset/raw/main/main.pdf) | [**Descargar ficha 2084 (A4)**](https://github.com/samtzai/neobilbao-ruleset/raw/main/ficha_personaje_2084.pdf) | [**Descargar ficha 2102 (A4)**](https://github.com/samtzai/neobilbao-ruleset/raw/main/ficha_personaje_2102.pdf) |
+
+## Descargas
+
+Enlaces de **descarga directa** de los PDF compilados (rama `main`):
+
+| Documento | Contenido | Descarga |
+| :--- | :--- | :--- |
+| Manual de reglas y ambientación | Libro de jugadores, sin spoilers, A5 | [**main.pdf**](https://github.com/samtzai/neobilbao-ruleset/raw/main/main.pdf) (74 pp., 22,3 MiB) |
+| Ficha 2084 | Hoja oficial de La Margen, A4 | [**ficha_personaje_2084.pdf**](https://github.com/samtzai/neobilbao-ruleset/raw/main/ficha_personaje_2084.pdf) (1 p.) |
+| Ficha 2102 | Hoja oficial de Los Zócalos, A4 | [**ficha_personaje_2102.pdf**](https://github.com/samtzai/neobilbao-ruleset/raw/main/ficha_personaje_2102.pdf) (1 p.) |
 
 ---
 
